@@ -102,7 +102,7 @@ I thrive on tackling complex challenges, driving innovation through collaboratio
 
 - This course introduces the Model Context Protocol (MCP) for agentic AI, including core concepts in prompting, configuring Claude, and setting up the supporting server       environment.
 
-## AWS Cloud:
+## AWS Courses:
 
 - Introduction to Cloud 101 [AWS Educate, 2025]:
 
