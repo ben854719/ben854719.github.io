@@ -146,7 +146,9 @@ I thrive on tackling complex challenges, driving innovation through collaboratio
 
 - Helped to  create a welcoming environment for attendees and supported community engagement.
 
-## Attend IT Industry Network Event:
+## IT Industry Event:
+
+- Bside Ottawa Conference (Ottawa, Ontario, November 2026)
 
 - CIS Summit 2026 (Ottawa, Ontario, May 2026)
 
