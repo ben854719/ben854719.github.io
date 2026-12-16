@@ -64,6 +64,14 @@ The Autonomous Merchant Growth Agent converts store signals into a 0–100 Store
 
 [github](https://github.com/ben854719/The-Autonomous-Merchant-Growth-Agent)
 
+## Sentinel AI Multi-Surface-Threat-Detection Security Dashboard:
+
+Description:
+
+SentinelAI is an AI-powered Security Operations Centre (SOC) combining phishing detection, fraud analysis, vulnerability scanning, and automated threat response through Agentic AI and interactive dashboards. Illustrative performance metrics include 98.5% threat detection, 95% phishing accuracy, 12,500+ emails analysed, 320 phishing attempts blocked, 99.2% monitoring coverage, 2.3-minute MTTD, and 8.7-minute MTTR.
+
+[github](https://github.com/ben854719/SentinelAI-Multi-Surface-Threat-Detection-Security-Dashboard)
+
 ## Continuous learning:
 
 I am a lifelong learner with a passion for staying ahead of the curve. I have deepened my expertise in Cybersecurity through Coursera and Data Scientist: Natural Language Processing as part of Codecademy’s online program. My curiosity fuels a continuous pursuit of knowledge, especially in rapidly evolving fields such as Agentic AI, large language models (LLMs), Generative AI, CLoud, Software and Cybersecurity. I strive not only to understand cutting-edge technology, but to apply it meaningfully and responsibly.
