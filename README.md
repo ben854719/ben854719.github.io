@@ -60,7 +60,7 @@ This application is a self evolving defense model that analyzes behavioral telem
 
 Description:
 
-The Autonomous Merchant Growth Agent converts store signals into a 0–100 Store Health Score, applies forecasting and anomaly detection to identify bottlenecks and growth opportunities, and prioritizes high-impact actions such as pricing adjustments, product page improvements, inventory alerts, and experiment ideas.
+The Autonomous Merchant Growth Agent is an AI-powered platform **deployed on Render** that converts store signals into a 0–100 Store Health Score, applies forecasting and anomaly detection to identify bottlenecks and growth opportunities, and prioritises high-impact actions such as pricing adjustments, product page improvements, inventory alerts, and experiment ideas.
 
 [github](https://github.com/ben854719/The-Autonomous-Merchant-Growth-Agent)
 
@@ -68,7 +68,7 @@ The Autonomous Merchant Growth Agent converts store signals into a 0–100 Store
 
 Description:
 
-SentinelAI is an AI-powered Security Operations Centre (SOC) combining phishing detection, fraud analysis, vulnerability scanning, and automated threat response through Agentic AI and interactive dashboards. Illustrative performance metrics include 98.5% threat detection, 95% phishing accuracy, 12,500+ emails analysed, 320 phishing attempts blocked, 99.2% monitoring coverage, 2.3-minute MTTD, and 8.7-minute MTTR.
+SentinelAI is an AI-powered Security Operations Centre (SOC) **deployed on Render**, combining phishing detection, fraud analysis, vulnerability scanning, and automated threat response through Agentic AI and interactive dashboards. Illustrative performance metrics include 98.5% threat detection, 95% phishing accuracy, 12,500+ emails analysed, 320 phishing attempts blocked, 99.2% monitoring coverage, 2.3-minute MTTD, and 8.7-minute MTTR.
 
 [github](https://github.com/ben854719/SentinelAI-Multi-Surface-Threat-Detection-Security-Dashboard)
 
