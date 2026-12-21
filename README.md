@@ -40,14 +40,6 @@ The system uses AWS Lambda and Agentic AI to diagnose issues in real time, secur
 
 [github](https://github.com/ben854719/System-Stability-and-Performance-Analysis)
 
-### Sentinel Threat Wall:
-
-Description:
-
-Sentinel ThreatWall combines a fast C++ firewall with AI-based anomaly detection, using real-time inspection and graph analysis to reveal hidden traffic patterns. Its agentic layer interprets anomalies, correlates signals, and suggests adaptive defenses, employing RS256-signed telemetry and rule distribution for security. The platform offers sub-5 ms processing, over 92% classification accuracy, 95% clustering resolution, and maintains throughput above 1 Gbps.
-
-[github](https://github.com/ben854719/Sentinel-ThreatWall)
-
 ### Autonomous Security Orchestration Layer:
 
 Description:
